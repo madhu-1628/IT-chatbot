@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSupport AI – Employee Login</title>
+    <meta name="description" content="Secure employee login for TechSupport AI – your 24/7 IT support assistant powered by Groq LLM.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-header">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>TechSupport<span>AI</span></h1>
+            </div>
+            <p class="tagline">Enterprise IT Assistance · Powered by Groq LLM</p>
+        </div>
+
+        <div class="login-card">
+            <div class="login-animation">
+                <div class="pulse-circle"></div>
+                <i class="fas fa-shield-alt"></i>
+            </div>
+
+            <h2>Employee Login</h2>
+            <p class="login-subtitle">Secure access to IT support services</p>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="employeeId">
+                        <i class="fas fa-id-badge"></i> Employee ID
+                    </label>
+                    <input type="text" id="employeeId" placeholder="e.g. EMP-10045" required autocomplete="off">
+                </div>
+
+                <div class="form-group">
+                    <label for="department">
+                        <i class="fas fa-building"></i> Department
+                    </label>
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option value="IT">IT Department</option>
+                        <option value="HR">Human Resources</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Operations">Operations</option>
+                        <option value="Sales">Sales</option>
+                        <option value="Legal">Legal</option>
+                        <option value="Engineering">Engineering</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="login-btn" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> Access IT Assistant
+                </button>
+
+                <div class="demo-note">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Demo Mode: any Employee ID works</span>
+                </div>
+            </form>
+
+            <div class="login-features">
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <span>24/7 IT Support</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-brain"></i>
+                    <span>Groq AI Powered</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bolt"></i>
+                    <span>Instant Answers</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="login-footer">
+            <p>© 2025 Company IT Department | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            <p class="emergency-contact">
+                <i class="fas fa-phone-alt"></i> Emergency IT Support: Ext. 9999
+            </p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const employeeId = document.getElementById('employeeId').value.trim();
+            const department  = document.getElementById('department').value;
+
+            if (!employeeId || !department) {
+                alert('Please enter your Employee ID and select a Department.');
+                return;
+            }
+
+            localStorage.setItem('employeeInfo', JSON.stringify({
+                id: employeeId,
+                department: department,
+                loginTime: new Date().toLocaleString()
+            }));
+
+            const btn = document.getElementById('loginBtn');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Authenticating…';
+            btn.disabled = true;
+
+            setTimeout(() => { window.location.href = 'index.html'; }, 1400);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon"
+      ],
+      "responses": [
+        "Hello! Welcome to IT Support. How can I assist you today?",
+        "Hi there! Ready to solve some IT issues?",
+        "Hello! I'm your IT assistant. What's on your mind?"
+      ]
+    },
+    {
+      "tag": "password_reset",
+      "patterns": [
+        "I forgot my password",
+        "Need to reset password",
+        "Can't login",
+        "Password not working",
+        "Reset my account"
+      ],
+      "responses": [
+        "To reset your password, visit https://portal.company.com/reset-password or contact helpdesk at ext. 5555.",
+        "For password reset, you can use the 'Forgot Password' link on the login page. Need more help?"
+      ]
+    },
+    {
+      "tag": "email_issues",
+      "patterns": [
+        "Email not working",
+        "Can't send email",
+        "Outlook problems",
+        "Email login issue",
+        "Email sync problem"
+      ],
+      "responses": [
+        "Try restarting Outlook first. If issue persists, check your network connection or contact helpdesk@company.com."
+      ]
+    },
+    {
+      "tag": "software_install",
+      "patterns": [
+        "Need software",
+        "Install program",
+        "New software request",
+        "Can't install",
+        "Software access"
+      ],
+      "responses": [
+        "Submit a software request through the IT Service Portal. Approval usually takes 24 hours."
+      ]
+    },
+    {
+      "tag": "hardware_issues",
+      "patterns": [
+        "Laptop not working",
+        "Keyboard broken",
+        "Monitor issue",
+        "Printer not printing",
+        "Hardware problem"
+      ],
+      "responses": [
+        "Please log a ticket with the hardware issue details. A technician will contact you within 2 hours."
+      ]
+    },
+    {
+      "tag": "network_problems",
+      "patterns": [
+        "No internet",
+        "WiFi not working",
+        "Network slow",
+        "Can't connect to VPN",
+        "Internet down"
+      ],
+      "responses": [
+        "First, restart your router. If using WiFi, try Ethernet. Still issues? Contact network team at ext. 7777."
+      ]
+    },
+    {
+      "tag": "stress_relief",
+      "patterns": [
+        "I'm stressed",
+        "Feeling overwhelmed",
+        "Need a break",
+        "Work pressure",
+        "Too much work"
+      ],
+      "responses": [
+        "Take a deep breath! Remember: Ctrl + Alt + Del works for computers, try Alt + Breath for yourself! Want a tech joke to lighten up?",
+        "I understand. Maybe try the 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds. Need a funny IT meme?"
+      ]
+    },
+    {
+      "tag": "joke_request",
+      "patterns": [
+        "Tell me a joke",
+        "Make me laugh",
+        "Funny IT joke",
+        "Tech joke",
+        "Cheer me up"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "What's a computer's favorite snack? Microchips!",
+        "Why was the JavaScript developer sad? Because he didn't know how to 'null' his feelings!"
+      ]
+    },
+    {
+      "tag": "meeting_help",
+      "patterns": [
+        "Teams not working",
+        "Zoom issue",
+        "Can't join meeting",
+        "Video conference problem",
+        "Audio not working"
+      ],
+      "responses": [
+        "Check your microphone/camera permissions. Try rejoining. For urgent meetings, dial-in: 1-800-COMPANY-IT"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Thanks, bye",
+        "Logging off"
+      ],
+      "responses": [
+        "Goodbye! Remember: when in doubt, restart!",
+        "See you! Your IT issues are now 42% solved! (According to my calculations)"
+      ]
+    },{
+  "tag": "two_factor_auth",
+  "patterns": [
+    "2FA not working",
+    "Can't receive authentication code",
+    "Two-factor authentication issue",
+    "Authenticator app problem",
+    "Security code not coming"
+  ],
+  "responses": [
+    "If 2FA isn't working, try these steps: 1) Check phone signal, 2) Use backup codes, 3) Contact security team ext. 2222.",
+    "For 2FA issues, you can request a temporary bypass from security@company.com (requires manager approval)."
+  ]
+},
+{
+  "tag": "vpn_access",
+  "patterns": [
+    "VPN not connecting",
+    "Can't access VPN",
+    "Remote access problem",
+    "Working from home issues",
+    "VPN credentials"
+  ],
+  "responses": [
+    "VPN issues? First, restart the VPN client. Still problems? Download latest config from portal.company.com/vpn",
+    "For VPN access, ensure you're using the corporate network. Contact remote.support@company.com for help."
+  ]
+},
+{
+  "tag": "phishing_report",
+  "patterns": [
+    "Received suspicious email",
+    "Phishing attempt",
+    "Report spam email",
+    "Suspicious link received",
+    "Email looks fake"
+  ],
+  "responses": [
+    "Forward suspicious emails to phishing@company.com immediately. DO NOT click any links!",
+    "Great catch! Forward the entire email to security@company.com and delete it from your inbox."
+  ]
+}
+  ]
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechAssist AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="layout-container">
+        
+        <!-- TOP HEADER -->
+        <header class="top-nav">
+            <div class="brand">
+                <div class="logo-box">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h1>TechAssist <span>AI</span></h1>
+            </div>
+            <div class="subtitle">
+                Your 24/7 IT Support Assistant
+            </div>
+            <div class="status-badge">
+                <span class="dot"></span> AI Assistant Online
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT AREA -->
+        <div class="main-content">
+            
+            <!-- CHAT AREA -->
+            <div class="chat-section">
+                <div class="chat-header">
+                    <h2><i class="fas fa-headset"></i> IT Support Chat</h2>
+                    <div class="chat-badges">
+                        <span><i class="fas fa-bolt"></i> Fast Response</span>
+                        <span><i class="fas fa-shield-alt"></i> Secure</span>
+                        <span><i class="fas fa-smile"></i> Friendly</span>
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Static Welcome Message matching screenshot -->
+                    <div class="message bot-message">
+                        <div class="msg-avatar"><i class="fas fa-robot"></i></div>
+                        <div class="message-bubble">
+                            <div class="sender-name">TechAssist AI</div>
+                            <div class="message-body">
+                                <p>👋 Hello! I'm your IT support assistant. I can help you with:</p>
+                                <ul>
+                                    <li><i class="fas fa-key"></i> Password reset</li>
+                                    <li><i class="fas fa-envelope"></i> Email issues</li>
+                                    <li><i class="fas fa-network-wired"></i> VPN problems</li>
+                                    <li><i class="fas fa-print"></i> Printer setup</li>
+                                    <li><i class="fas fa-laptop"></i> Hardware troubles</li>
+                                    <li><i class="fas fa-video"></i> Meeting tech</li>
+                                    <li><i class="fas fa-heart"></i> Stress relief tips</li>
+                                </ul>
+                                <p>How can I assist you today?</p>
+                            </div>
+                            <div class="msg-time">Just now</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Typing Indicator -->
+                <div class="typing-indicator" id="typingIndicator">
+                    <div class="msg-avatar"><i class="fas fa-robot"></i></div>
+                    <div class="message-bubble typing-bubble">
+                        <div class="typing-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <div class="input-wrapper">
+                        <input type="text" id="messageInput" placeholder="Type your IT issue here... (Press Enter to send)" autocomplete="off">
+                        <button id="sendButton"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIDEBAR -->
+            <div class="sidebar-section">
+                <!-- Card 1 -->
+                <div class="side-card">
+                    <h3><i class="fas fa-info-circle"></i> About This Assistant</h3>
+                    <p>Powered by Deep Learning AI, I provide instant IT support and troubleshooting for common workplace issues.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="side-card">
+                    <h3><i class="fas fa-cogs"></i> Common Solutions</h3>
+                    <ul class="solution-list">
+                        <li><i class="fas fa-redo"></i> Restart device first</li>
+                        <li><i class="fas fa-plug"></i> Check connections</li>
+                        <li><i class="fas fa-sync"></i> Update software</li>
+                        <li><i class="fas fa-id-badge"></i> Verify credentials</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="side-card">
+                    <h3><i class="fas fa-phone-alt"></i> Emergency Contacts</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-laptop-medical"></i> IT Help Desk: <strong>ext. 4357</strong></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
